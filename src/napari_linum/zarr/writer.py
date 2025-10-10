@@ -6,7 +6,7 @@ import numcodecs
 import os
 from os import path
 
-from linumpy.io.zarr import save_zarr
+# from linumpy.io.zarr import save_zarr
 
 from ..widget import LinumWidget
 
@@ -140,5 +140,5 @@ class ZarrWriter(LinumWidget):
     def _save_omezarr(self):
         data = get_layer_by_name(self._viewer, self._source_layer.value).data
         scales = self._source_layer.value.scale
-        save_zarr(data, self._save_path, scales=scales, overwrite=self._overwrite.value)
+        # save_zarr(data, self._save_path, scales=scales, overwrite=self._overwrite.value)
 

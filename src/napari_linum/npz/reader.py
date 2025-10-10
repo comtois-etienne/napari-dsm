@@ -4,7 +4,7 @@ from magicgui.widgets import CheckBox, create_widget, PushButton, EmptyWidget, L
 
 from ..widget import LinumWidget
 from ..utils import get_name, get_extension
-from linumpy.io.npz import read_numpy_data
+# from linumpy.io.npz import read_numpy_data
 
 if TYPE_CHECKING:
     import napari
@@ -43,8 +43,9 @@ class NpzReader(LinumWidget):
             self._update_message('Error loading file')
 
     def _load_labels(self):
-        data, _ = read_numpy_data(self._file_path.value)
-        self._viewer.add_labels(data, name=get_name(self._file_path.value))
+        pass
+        # data, _ = read_numpy_data(self._file_path.value)
+        # self._viewer.add_labels(data, name=get_name(self._file_path.value))
 
     def _load_data(self):
         data, _ = read_numpy_data(self._file_path.value)

@@ -4,7 +4,7 @@ from magicgui.widgets import CheckBox, create_widget, PushButton, EmptyWidget, L
 
 from ..widget import LinumWidget
 from ..utils import get_name, get_extension
-from linumpy.io.npz import write_numpy
+# from linumpy.io.npz import write_numpy
 
 from ..layer.layer_utils import (
     get_layers,
@@ -48,7 +48,7 @@ class NpzWriter(LinumWidget):
         try:
             layer = get_layer_by_name(self._viewer, self._source_layer.value)
             file_path = path.join(self._file_path.value, layer.name)
-            write_numpy(file_path, data=layer.data)
+            # write_numpy(file_path, data=layer.data)
         except Exception as e:
             print(e)
             self._update_message('Error saving file')
