@@ -6,59 +6,69 @@ visibility: public
 categories: ["Annotation", "Segmentation", "Acquisition"]
 contributions:
   commands:
-    - id: napari-linum.labels_layer_converter_widget
-      python_name: napari_linum:LabelsLayerConverter
-      title: Labels Layer Converter Tools
-    - id: napari-linum.shapes_layer_converter_widget
-      python_name: napari_linum:ShapesLayerConverter
-      title: Shapes Layer Converter Tools
-    - id: napari-linum.points_layer_converter_widget
-      python_name: napari_linum:PointsLayerConverter
-      title: Points Layer Converter Tools
-    - id: napari-linum.points_layer_volume_widget
-      python_name: napari_linum:PointsLayerVolume
-      title: Volume from points
-    - id: napari-linum.ortho_reader_widget
-      python_name: napari_linum:OrthoReader
-      title: Orthophoto Reader
-    - id: napari-linum.zarr_reader_widget
-      python_name: napari_linum:ZarrReader
-      title: Zarr File Reader
-    - id: napari-linum.zarr_writer_widget
-      python_name: napari_linum:ZarrWriter
-      title: Zarr File Writer
-    - id: napari-linum.npz_reader_widget
-      python_name: napari_linum:NpzReader
-      title: Numpy File Reader
-    - id: napari-linum.npz_writer_widget
-      python_name: napari_linum:NpzWriter
-      title: Numpy File Writer
-    - id: napari-linum.slice_reader_widget
-      python_name: napari_linum:SliceReader
-      title: Images Slices Reader
-    - id: napari-linum.ras_widget
-      python_name: napari_linum:Ras
-      title: RAS reorientation
+    # - id: napari-linum.labels_layer_converter_widget
+    #   python_name: napari_linum:LabelsLayerConverter
+    #   title: Labels Layer Converter Tools
+    # - id: napari-linum.shapes_layer_converter_widget
+    #   python_name: napari_linum:ShapesLayerConverter
+    #   title: Shapes Layer Converter Tools
+    # - id: napari-linum.points_layer_converter_widget
+    #   python_name: napari_linum:PointsLayerConverter
+    #   title: Points Layer Converter Tools
+    # - id: napari-linum.points_layer_volume_widget
+    #   python_name: napari_linum:PointsLayerVolume
+    #   title: Volume from points
+    # - id: napari-linum.ortho_reader_widget
+    #   python_name: napari_linum:OrthoReader
+    #   title: Orthophoto Reader
+    # - id: napari-linum.zarr_reader_widget
+    #   python_name: napari_linum:ZarrReader
+    #   title: Zarr File Reader
+    # - id: napari-linum.zarr_writer_widget
+    #   python_name: napari_linum:ZarrWriter
+    #   title: Zarr File Writer
+    # - id: napari-linum.npz_reader_widget
+    #   python_name: napari_linum:NpzReader
+    #   title: Numpy File Reader
+    # - id: napari-linum.npz_writer_widget
+    #   python_name: napari_linum:NpzWriter
+    #   title: Numpy File Writer
+    # - id: napari-linum.slice_reader_widget
+    #   python_name: napari_linum:SliceReader
+    #   title: Images Slices Reader
+    # - id: napari-linum.ras_widget
+    #   python_name: napari_linum:Ras
+    #   title: RAS reorientation
+    - id: napari-linum.labels_widget
+      python_name: napari_linum:SaveLabelsWidget
+      title: Geotiff Labels
+    - id: napari-linum.points_data
+      python_name: napari_linum:PointsData
+      title: Points Annotation
   widgets:
-    - command: napari-linum.labels_layer_converter_widget
-      display_name: Labels Layer Converter Tools
-    - command: napari-linum.shapes_layer_converter_widget
-      display_name: Shapes Layer Converter Tools
-    - command: napari-linum.points_layer_converter_widget
-      display_name: Points Layer Converter Tools
-    - command: napari-linum.points_layer_volume_widget
-      display_name: Annotation Volume Tools
-    - command: napari-linum.ortho_reader_widget
-      display_name: Orthophoto File Reader
-    - command: napari-linum.zarr_reader_widget
-      display_name: Zarr File Reader
-    - command: napari-linum.zarr_writer_widget
-      display_name: Zarr File Writer
-    - command: napari-linum.npz_reader_widget
-      display_name: Numpy File Reader
-    - command: napari-linum.npz_writer_widget
-      display_name: Numpy File Writer
-    - command: napari-linum.slice_reader_widget
-      display_name: Images Slices Reader
-    - command: napari-linum.ras_widget
-      display_name: RAS reorientation
+    # - command: napari-linum.labels_layer_converter_widget
+    #   display_name: Labels Layer Converter Tools
+    # - command: napari-linum.shapes_layer_converter_widget
+    #   display_name: Shapes Layer Converter Tools
+    # - command: napari-linum.points_layer_converter_widget
+    #   display_name: Points Layer Converter Tools
+    # - command: napari-linum.points_layer_volume_widget
+    #   display_name: Annotation Volume Tools
+    # - command: napari-linum.ortho_reader_widget
+    #   display_name: Orthophoto File Reader
+    # - command: napari-linum.zarr_reader_widget
+    #   display_name: Zarr File Reader
+    # - command: napari-linum.zarr_writer_widget
+    #   display_name: Zarr File Writer
+    # - command: napari-linum.npz_reader_widget
+    #   display_name: Numpy File Reader
+    # - command: napari-linum.npz_writer_widget
+    #   display_name: Numpy File Writer
+    # - command: napari-linum.slice_reader_widget
+    #   display_name: Images Slices Reader
+    # - command: napari-linum.ras_widget
+    #   display_name: RAS reorientation
+    - command: napari-linum.labels_widget
+      display_name: Geotiff Labels
+    - command: napari-linum.points_data
+      display_name: Points Annotation
