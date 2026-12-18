@@ -2,7 +2,7 @@ from typing import TYPE_CHECKING
 
 from magicgui.widgets import CheckBox, create_widget, PushButton, EmptyWidget, Label, FileEdit, FloatSpinBox, ComboBox
 
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 from ..utils import get_name, get_extension
 # from linumpy.io.npz import write_numpy
 
@@ -17,7 +17,7 @@ if TYPE_CHECKING:
     import napari
 
 
-class NpzWriter(LinumWidget):
+class NpzWriter(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
 

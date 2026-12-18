@@ -1,6 +1,6 @@
 from typing import TYPE_CHECKING
 
-from .widget import LinumWidget
+from .widget import DsmWidget
 from magicgui.widgets import Container, Label, PushButton, LineEdit, EmptyWidget, create_widget, FileEdit
 import time
 import webbrowser
@@ -166,7 +166,7 @@ def get_csv_path(viewer, tile_dir: str):
     return save_path
 
 
-class SaveLabelsWidget(LinumWidget):
+class SaveLabelsWidget(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
 

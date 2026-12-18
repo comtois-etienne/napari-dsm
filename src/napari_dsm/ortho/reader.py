@@ -8,7 +8,7 @@ import imageio.v2 as iio
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 from ..utils import get_name, get_extension
 
 _DEFAULT_MAX_IMAGE_PIXELS = 89478485
@@ -17,7 +17,7 @@ if TYPE_CHECKING:
     import napari
 
 
-class OrthoReader(LinumWidget):
+class OrthoReader(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
         self._path_input = FileEdit(label="Path", mode='r')

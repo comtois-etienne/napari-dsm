@@ -8,7 +8,7 @@ from os import path
 
 # from linumpy.io.zarr import save_zarr
 
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 
 from ..layer.layer_utils import (
     get_layers,
@@ -50,7 +50,7 @@ def compress_zarr(zarr_arr, method):
     return zarr.array(zarr_arr, compressor=compressor)
 
 
-class ZarrWriter(LinumWidget):
+class ZarrWriter(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
 

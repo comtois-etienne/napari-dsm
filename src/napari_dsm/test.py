@@ -1,6 +1,6 @@
 from typing import TYPE_CHECKING
 
-from .widget import LinumWidget
+from .widget import DsmWidget
 from magicgui.widgets import Container, Label, PushButton, LineEdit
 import time
 
@@ -8,7 +8,7 @@ if TYPE_CHECKING:
     import napari
 
 
-class TestWidget(LinumWidget):
+class TestWidget(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
 

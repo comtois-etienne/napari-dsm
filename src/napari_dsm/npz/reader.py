@@ -2,7 +2,7 @@ from typing import TYPE_CHECKING
 
 from magicgui.widgets import CheckBox, create_widget, PushButton, EmptyWidget, Label, FileEdit, FloatSpinBox, ComboBox
 
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 from ..utils import get_name, get_extension
 # from linumpy.io.npz import read_numpy_data
 
@@ -10,7 +10,7 @@ if TYPE_CHECKING:
     import napari
 
 
-class NpzReader(LinumWidget):
+class NpzReader(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
         self._file_path = FileEdit(label="Path", mode='r')

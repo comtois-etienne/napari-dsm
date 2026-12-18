@@ -9,7 +9,7 @@ from skimage import filters
 import os
 import imageio.v2 as iio
 
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 
 if TYPE_CHECKING:
     import napari
@@ -48,7 +48,7 @@ def get_image_path(folder_path, index):
     return images_names[index]
 
 
-class SliceReader(LinumWidget):
+class SliceReader(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
         self._img_path = FileEdit(label="Images Folder Path", mode='d')

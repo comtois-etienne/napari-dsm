@@ -1,11 +1,11 @@
-# napari-linum
+# napari-dsm
 
-[![License BSD-3](https://img.shields.io/pypi/l/napari-linum.svg?color=green)](https://github.com/comtois-etienne/napari-linum/raw/main/LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/napari-linum.svg?color=green)](https://pypi.org/project/napari-linum)
-[![Python Version](https://img.shields.io/pypi/pyversions/napari-linum.svg?color=green)](https://python.org)
-[![tests](https://github.com/comtois-etienne/napari-linum/workflows/tests/badge.svg)](https://github.com/comtois-etienne/napari-linum/actions)
-[![codecov](https://codecov.io/gh/comtois-etienne/napari-linum/branch/main/graph/badge.svg)](https://codecov.io/gh/comtois-etienne/napari-linum)
-[![napari hub](https://img.shields.io/endpoint?url=https://api.napari-hub.org/shields/napari-linum)](https://napari-hub.org/plugins/napari-linum)
+[![License BSD-3](https://img.shields.io/pypi/l/napari-dsm.svg?color=green)](https://github.com/comtois-etienne/napari-dsm/raw/main/LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/napari-dsm.svg?color=green)](https://pypi.org/project/napari-dsm)
+[![Python Version](https://img.shields.io/pypi/pyversions/napari-dsm.svg?color=green)](https://python.org)
+[![tests](https://github.com/comtois-etienne/napari-dsm/workflows/tests/badge.svg)](https://github.com/comtois-etienne/napari-dsm/actions)
+[![codecov](https://codecov.io/gh/comtois-etienne/napari-dsm/branch/main/graph/badge.svg)](https://codecov.io/gh/comtois-etienne/napari-dsm)
+[![napari hub](https://img.shields.io/endpoint?url=https://api.napari-hub.org/shields/napari-dsm)](https://napari-hub.org/plugins/napari-dsm)
 
 plugin for zarr file format segmentation
 
@@ -23,15 +23,15 @@ https://napari.org/stable/plugins/index.html
 
 ## Installation
 
-You can install `napari-linum` via [pip]:
+You can install `napari-dsm` via [pip]:
 
-    pip install napari-linum
+    pip install napari-dsm
 
 
 
 To install latest development version :
 
-    pip install git+https://github.com/comtois-etienne/napari-linum.git
+    pip install git+https://github.com/comtois-etienne/napari-dsm.git
 
 
 ## Contributing
@@ -42,7 +42,7 @@ the coverage at least stays the same before you submit a pull request.
 ## License
 
 Distributed under the terms of the [BSD-3] license,
-"napari-linum" is free and open source software
+"napari-dsm" is free and open source software
 
 ## Issues
 
@@ -59,7 +59,7 @@ If you encounter any problems, please [file an issue] along with a detailed desc
 [Mozilla Public License 2.0]: https://www.mozilla.org/media/MPL/2.0/index.txt
 [cookiecutter-napari-plugin]: https://github.com/napari/cookiecutter-napari-plugin
 
-[file an issue]: https://github.com/comtois-etienne/napari-linum/issues
+[file an issue]: https://github.com/comtois-etienne/napari-dsm/issues
 
 [napari]: https://github.com/napari/napari
 [tox]: https://tox.readthedocs.io/en/latest/

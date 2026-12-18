@@ -1,7 +1,7 @@
 from typing import TYPE_CHECKING
 
 from magicgui.widgets import CheckBox, create_widget, PushButton, EmptyWidget
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 
 
 if TYPE_CHECKING:
@@ -14,7 +14,7 @@ def get_revert_button_text(last_action):
     return f"< Revert '{last_action}' >"
 
 
-class LayerConverter(LinumWidget):
+class LayerConverter(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
         

@@ -3,7 +3,7 @@
 # pip install git+https://github.com/facebookresearch/segment-anything.git
 # /Applications/anaconda3/envs/uav_tc/bin/pip install git+https://github.com/facebookresearch/segment-anything.git
 
-name: napari_linum
+name: napari_dsm
 channels:
   - defaults
   - conda-forge
@@ -34,10 +34,10 @@ dependencies:
   # - napari-ome-zarr
   # - cookiecutter
   # - linumpy
-  # - napari-linum
+  # - napari-dsm
   # - liom-toolkit
-prefix: /Applications/anaconda3/envs/napari_linum
+prefix: /Applications/anaconda3/envs/napari_dsm
 
-# to install napari-linum plugin
-# /opt/anaconda3/envs/napari_linum/bin/pip install -e .
-# /opt/anaconda3/envs/napari_linum/bin/pip install napari-ome-zarr
+# to install napari-dsm plugin
+# /opt/anaconda3/envs/napari_dsm/bin/pip install -e .
+# /opt/anaconda3/envs/napari_dsm/bin/pip install napari-ome-zarr
