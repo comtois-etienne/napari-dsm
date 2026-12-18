@@ -1,6 +1,6 @@
 from typing import TYPE_CHECKING
 
-from .widget import LinumWidget
+from .widget import DsmWidget
 from magicgui.widgets import Container, Label, PushButton, LineEdit, EmptyWidget, create_widget, FileEdit, SpinBox, ComboBox
 import time
 from .utils import get_layer_by_name, get_image_layer
@@ -54,7 +54,7 @@ def delete_outside(viewer, points_layer):
     points_layer.features = new_features_df
 
 
-class PointsData(LinumWidget):
+class PointsData(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
 

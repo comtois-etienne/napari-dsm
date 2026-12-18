@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-"""napari-linum"""
+"""napari-dsm"""
 
 from importlib.metadata import distribution
 import argparse
@@ -10,9 +10,9 @@ import os
 
 def check_conda_env():
     active_env = os.getenv('CONDA_DEFAULT_ENV')
-    if active_env != 'napari_linum':
-        print(f"Warning: You are not in the 'napari_linum' conda environment. You are in the '{active_env}' environment.")
-        print("Please run : conda activate napari_linum")
+    if active_env != 'napari_dsm':
+        print(f"Warning: You are not in the 'napari_dsm' conda environment. You are in the '{active_env}' environment.")
+        print("Please run : conda activate napari_dsm")
         exit(1)
 
 
@@ -38,7 +38,7 @@ def check_dependencies():
         'napari-segment-anything',
         'napari-ome-zarr',
         'linumpy',
-        'napari-linum',
+        'napari-dsm',
     ]
 
     not_installed = []
@@ -51,12 +51,12 @@ def check_dependencies():
             not_installed.append(dependency)
     
     # if napari and linumpy are not installed, then print message
-    if 'napari' in not_installed or 'linumpy' in not_installed or 'napari-linum' in not_installed:
-        print("Please install all conda dependencies in the environment 'napari_linum' before running the application.")
+    if 'napari' in not_installed or 'linumpy' in not_installed or 'napari-dsm' in not_installed:
+        print("Please install all conda dependencies in the environment 'napari_dsm' before running the application.")
         exit(1)
 
 
-def run_napari_linum():
+def run_napari_dsm():
     import napari
     viewer = napari.Viewer()
     napari.run()
@@ -65,7 +65,7 @@ def run_napari_linum():
 def main():
     check_conda_env()
     check_dependencies()
-    run_napari_linum()
+    run_napari_dsm()
 
 
 if __name__ == "__main__":

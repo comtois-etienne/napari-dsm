@@ -5,7 +5,7 @@ import zarr
 import numpy as np
 from os import path
 
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 from ..utils import get_name, get_extension
 from ..layer.layer_utils import get_layer_by_name
 
@@ -13,7 +13,7 @@ if TYPE_CHECKING:
     import napari
 
 
-class ZarrReader(LinumWidget):
+class ZarrReader(DsmWidget):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
         self._zarr_path = FileEdit(label="Zarr Path", mode='d')

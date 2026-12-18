@@ -1,0 +1,74 @@
+name: napari-dsm
+display_name: dsm tools for segmentation
+# use 'hidden' to remove plugin from napari hub search results
+visibility: public
+# see https://napari.org/stable/plugins/manifest.html for valid categories
+categories: ["Annotation", "Segmentation", "Acquisition"]
+contributions:
+  commands:
+    # - id: napari-dsm.labels_layer_converter_widget
+    #   python_name: napari_dsm:LabelsLayerConverter
+    #   title: Labels Layer Converter Tools
+    # - id: napari-dsm.shapes_layer_converter_widget
+    #   python_name: napari_dsm:ShapesLayerConverter
+    #   title: Shapes Layer Converter Tools
+    # - id: napari-dsm.points_layer_converter_widget
+    #   python_name: napari_dsm:PointsLayerConverter
+    #   title: Points Layer Converter Tools
+    # - id: napari-dsm.points_layer_volume_widget
+    #   python_name: napari_dsm:PointsLayerVolume
+    #   title: Volume from points
+    # - id: napari-dsm.ortho_reader_widget
+    #   python_name: napari_dsm:OrthoReader
+    #   title: Orthophoto Reader
+    # - id: napari-dsm.zarr_reader_widget
+    #   python_name: napari_dsm:ZarrReader
+    #   title: Zarr File Reader
+    # - id: napari-dsm.zarr_writer_widget
+    #   python_name: napari_dsm:ZarrWriter
+    #   title: Zarr File Writer
+    # - id: napari-dsm.npz_reader_widget
+    #   python_name: napari_dsm:NpzReader
+    #   title: Numpy File Reader
+    # - id: napari-dsm.npz_writer_widget
+    #   python_name: napari_dsm:NpzWriter
+    #   title: Numpy File Writer
+    # - id: napari-dsm.slice_reader_widget
+    #   python_name: napari_dsm:SliceReader
+    #   title: Images Slices Reader
+    # - id: napari-dsm.ras_widget
+    #   python_name: napari_dsm:Ras
+    #   title: RAS reorientation
+    - id: napari-dsm.labels_widget
+      python_name: napari_dsm:SaveLabelsWidget
+      title: Geotiff Labels
+    - id: napari-dsm.points_data
+      python_name: napari_dsm:PointsData
+      title: Points Annotation
+  widgets:
+    # - command: napari-dsm.labels_layer_converter_widget
+    #   display_name: Labels Layer Converter Tools
+    # - command: napari-dsm.shapes_layer_converter_widget
+    #   display_name: Shapes Layer Converter Tools
+    # - command: napari-dsm.points_layer_converter_widget
+    #   display_name: Points Layer Converter Tools
+    # - command: napari-dsm.points_layer_volume_widget
+    #   display_name: Annotation Volume Tools
+    # - command: napari-dsm.ortho_reader_widget
+    #   display_name: Orthophoto File Reader
+    # - command: napari-dsm.zarr_reader_widget
+    #   display_name: Zarr File Reader
+    # - command: napari-dsm.zarr_writer_widget
+    #   display_name: Zarr File Writer
+    # - command: napari-dsm.npz_reader_widget
+    #   display_name: Numpy File Reader
+    # - command: napari-dsm.npz_writer_widget
+    #   display_name: Numpy File Writer
+    # - command: napari-dsm.slice_reader_widget
+    #   display_name: Images Slices Reader
+    # - command: napari-dsm.ras_widget
+    #   display_name: RAS reorientation
+    - command: napari-dsm.labels_widget
+      display_name: Geotiff Labels
+    - command: napari-dsm.points_data
+      display_name: Points Annotation

@@ -7,7 +7,7 @@ if TYPE_CHECKING:
     import napari
 
 
-class LinumWidget(Container):
+class DsmWidget(Container):
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__()
         self._viewer = viewer

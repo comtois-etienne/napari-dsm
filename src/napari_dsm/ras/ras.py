@@ -9,7 +9,7 @@ from skimage import filters
 import os
 import imageio.v2 as iio
 
-from ..widget import LinumWidget
+from ..widget import DsmWidget
 from ..layer.layer_utils import get_layer_by_name
 
 if TYPE_CHECKING:
@@ -19,7 +19,7 @@ if TYPE_CHECKING:
 POINT_LAYERS = ['anterieur', 'posterieur', 'superieur', 'inferieur']
 
 
-class Ras(LinumWidget):
+class Ras(DsmWidget):
 
     def __init__(self, viewer: "napari.viewer.Viewer"):
         super().__init__(viewer)
